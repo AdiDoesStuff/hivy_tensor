@@ -1,75 +1,98 @@
-# Hivy
+<p align="center">
+  <img src="favicon.png" alt="Hivy" width="88" />
+</p>
 
-**Your campus. One feed. Zero noise.**
+<h1 align="center">Your campus. One feed. Zero noise.</h1>
 
-Hivy is one verified place for events, hackathons, club recruitment, teammates and campus rooms at Amrita Vishwa Vidyapeetham, Coimbatore. It is built by Tensor Club and is in public beta.
+<p align="center">
+  Verified events, hackathons, club recruitment, teammates and campus rooms, all in one place.<br />
+  For Amrita Vishwa Vidyapeetham, Coimbatore. Built by Tensor Club.
+</p>
 
-This repository holds the beta landing page and the Android releases. The app's source code is kept elsewhere.
+<p align="center">
+  <a href="https://github.com/Sujay-197/hivy_tensor/releases/latest/download/hivy.apk"><b>Download for Android</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://hivy.pages.dev"><b>Open the web app</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://sujay-197.github.io/hivy_tensor/"><b>Visit the website</b></a>
+</p>
 
-| | |
+<p align="center">
+  <img src="img/web-home.webp" alt="Hivy on the web" width="720" />
+</p>
+
+---
+
+## Why Hivy
+
+Campus life is scattered across twenty WhatsApp groups, missed flyers and notices nobody checked. Hivy brings it together.
+
+| Before | With Hivy |
 |---|---|
-| Landing page | https://sujay-197.github.io/hivy_tensor/ |
-| Web app | https://hivy.pages.dev |
-| Android APK (latest) | [Download hivy.apk](https://github.com/Sujay-197/hivy_tensor/releases/latest/download/hivy.apk) |
-| All releases | [Releases](https://github.com/Sujay-197/hivy_tensor/releases) |
+| Notices scattered across 20 WhatsApp groups | One searchable, verified campus feed |
+| Missed hackathon deadlines | A spotlight with live countdowns |
+| No idea who to team up with | Team Finder, matched by the skills your team is missing |
+| Spam and unverified notices | Every club post reviewed before it goes live |
+| Hunting for faculty cabins and emails | A searchable directory with one-tap copy |
+| Lost between blocks, labs and timings | A campus map with floors and hours |
 
-Hivy is a student project, not an official Amrita service.
+## Everything on campus, in one app
 
-## Install on Android
+<p align="center">
+  <img src="img/phone-events.webp" alt="Events" width="200" />
+  &nbsp;
+  <img src="img/phone-clubs.webp" alt="Clubs" width="200" />
+  &nbsp;
+  <img src="img/phone-map.webp" alt="Campus map" width="200" />
+</p>
 
-1. On your phone, download [hivy.apk](https://github.com/Sujay-197/hivy_tensor/releases/latest/download/hivy.apk).
-2. Open it. If Android asks, allow your browser to install apps.
-3. Sign in with your @amrita.edu email and the 6-digit code it sends you.
+**Discover**
+- **Spotlight and Today:** featured hackathons with live countdowns, and what's on today
+- **Events and Hackathons:** filter by club or date, tap "I'm going", and jump straight to registration
+- **Club Posts:** official notices and recruitment drives in one stream
+- **Club Showcases:** follow clubs, browse past events and see photo recaps
 
-To update, download and open the newest APK. It installs over the old one. iOS is coming soon. Until then, use the web app.
+**Get things done**
+- **Team Finder:** pitch an idea, list the roles you need, and recruit a verified squad
+- **Campus Map:** blocks, labs, the auditorium, floors and opening hours
+- **Faculty Directory:** find teachers by name, subject or block
+- **Instant Search:** typo-tolerant search across events, posts, clubs and staff
 
-## What's in Hivy
+**Stay in the loop**
+- **Real-time alerts:** in-app and push notifications from the clubs you follow
 
-- **Discovery:** Spotlight and Today, Events and Hackathons, Club Posts, Club Showcases
-- **Campus tools:** Team Finder, Campus Map, Faculty Directory, Instant Search
-- **Admin and safety:** Real-time alerts, Club Backoffice, an approval workflow, smart moderation
+## Built on trust
 
-Every club event and post is reviewed by a Super Admin before students see it. Team contact details stay hidden until a join request is accepted.
+- **Amrita only.** Only verified @amrita.edu accounts can sign in or see campus content.
+- **No passwords.** Sign in with your email and a one-time 6-digit code.
+- **Your account stays yours.** Hivy never reads or asks for your college mail, Drive or Teams.
+- **Every post is checked.** Club events, posters and edits are reviewed by a Super Admin before anyone sees them.
+- **Contacts stay private.** Phone numbers and chat links are shared only between accepted teammates.
+- **Safe by default.** Automated text checks, anti-spam limits and one-tap reporting keep the feed clean.
+- **Hosted in India,** for fast access on campus.
 
-## Releasing a new APK
+## Get started in 30 seconds
 
-Each release is tagged with the version shown on the app's sign-in screen. The APK is always uploaded as `hivy.apk`, so the "latest" download link never changes.
+1. **Get Hivy:** [download the Android app](https://github.com/Sujay-197/hivy_tensor/releases/latest/download/hivy.apk) or open [hivy.pages.dev](https://hivy.pages.dev) in any browser.
+2. **Sign in** with your @amrita.edu email and the 6-digit code we send you.
+3. **Follow your clubs** and never miss what's happening on campus.
 
-1. Copy the release APK and name it `hivy.apk`.
-2. Create the release:
+On Android, if your phone asks, allow your browser to install apps. iPhone app coming soon; until then, the web app works on any phone.
 
-   ```
-   gh release create v0.16.18 hivy.apk --title "Hivy 0.16.18" --notes "What changed, in a few lines"
-   ```
+## What's new
 
-   The newest release becomes "Latest", and the download link serves it automatically.
-3. Add the version to the release notes on the landing page (see below). Also update the version in the "Download the APK" card in `index.html`.
+**v0.16.17 · Beta rollout.** Hivy is now in public beta on web and Android, with a new Clubs page, full-screen event covers and photo recaps, and many fixes. [See all releases →](https://github.com/Sujay-197/hivy_tensor/releases)
 
-Upload only production builds (package `app.tensor.hivy`), never staging builds.
+**Coming next:** more campus map buildings, showcases for every club, and sign-in with your Microsoft Amrita account.
 
-## Editing the landing page
+## Shaped by your feedback
 
-The page is plain HTML and CSS with no build step. Pushing to `main` publishes it through GitHub Pages within a minute or two.
+Hivy is in public beta, and it's built by students for students. Found a bug, a missing room, or a teacher we haven't listed? Tell the Tensor team. Your feedback decides what we build next.
 
-To preview it locally:
+<p align="center">
+  <img src="img/tensor.webp" alt="Tensor Club" width="64" /><br />
+  <b>Built by Tensor Club</b><br />
+  Amrita Vishwa Vidyapeetham, Coimbatore
+</p>
 
-```
-python -m http.server 5180
-```
-
-Then open http://localhost:5180.
-
-| What | Where |
-|---|---|
-| All page content | `index.html` |
-| Release notes | the `timeline` list in `index.html`. Add the new release at the top, and move the `tl--latest` class and the "Latest" tag to it |
-| Styles | `css/site.css`. It uses only design tokens, never raw colours or sizes |
-| Design tokens and fonts | `css/tokens.css`, `css/fonts.css`, `fonts/`. These are copies from the app's design system; copy them again when it changes |
-| Screenshots | `img/`, taken from the brochure |
-| Brochure | `hivy-beta-brochure.pdf` |
-
-Still to do: add the feedback form link and contact email in the contact section of `index.html` (marked `TODO`).
-
-## Licence
-
-The fonts are under the SIL Open Font License; see `fonts/OFL-*.txt`. The Hivy name, logo and screenshots belong to Tensor Club.
+<p align="center"><sub>Hivy is a student project, not an official Amrita service.</sub></p>
