@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hivy public beta · Amrita Coimbatore</title>
+    <meta
+      name="description"
+      content="Hivy is one verified feed for Amrita Coimbatore: events, hackathons, club recruitment, teammates and campus rooms. Public beta by Tensor Club."
+    />
+    <link rel="icon" type="image/png" href="favicon.png" />
+    <link rel="preload" href="fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/site.css?v=4" />
+    <script src="theme.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <div class="wash" aria-hidden="true">
+      <span class="wash__sky"></span>
+      <span class="wash__coral"></span>
+      <span class="wash__orb"></span>
+    </div>
+
+    <header class="top">
+      <a class="brand" href="#top" aria-label="Hivy home">
+        <img src="favicon.png" alt="" width="32" height="32" />
+        <span>hivy</span>
+      </a>
+      <nav class="nav" aria-label="Sections">
+        <a href="#fixes">Fixes</a>
+        <a href="#contact">Contact</a>
+        <a href="#get">Get Hivy</a>
+      </nav>
+      <a class="pill pill--dark" href="https://hivy.pages.dev">Open Hivy</a>
+    </header>
+
+    <main id="main">
+      <!-- 1. Landing -->
+      <section class="hero" id="top">
+        <div class="hero__copy">
+          <p class="eyebrow">Public beta · Amrita Vishwa Vidyapeetham, Coimbatore</p>
+          <h1 class="hero__title">
+            Your campus.<br />
+            One feed.<br />
+            <span class="hero__accent">Zero noise.</span>
+          </h1>
+          <p class="hero__lede">
+            Verified events, hackathons, club recruitment, teammates and campus rooms. Sign in with your
+            @amrita.edu code. Every club notice is reviewed before it goes live.
+          </p>
+          <div class="hero__ctas">
+            <a class="pill pill--primary" href="https://hivy.pages.dev">Open the web app</a>
+            <a class="pill pill--ghost" href="#get">Android APK &amp; brochure</a>
+          </div>
+        </div>
+
+        <div class="hero__stage" aria-label="What Hivy does">
+          <div class="side-note">
+            <p class="side-note__title">12 campus modules,<br />one login</p>
+            <a class="link" href="#get">Get the brochure</a>
+          </div>
+
+          <div class="card card--stat">
+            <span class="chip chip--outline">12 modules</span>
+            <svg class="wave" viewBox="0 0 120 48" aria-hidden="true">
+              <path d="M2 24 C 17 4, 32 4, 47 24 S 77 44, 92 24 S 112 8, 118 16" />
+              <path class="wave__ghost" d="M2 30 C 17 44, 32 44, 47 26 S 77 4, 92 22 S 112 40, 118 34" />
+            </svg>
+          </div>
+
+          <a class="card card--report" href="#fixes">
+            <span class="card__kicker">v0.16.17 · Beta rollout</span>
+            <span class="card__title">What's<br />new</span>
+            <span class="arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9" /></svg>
+            </span>
+            <img class="card__shot" src="img/phone-events.webp" alt="" width="520" height="1152" />
+          </a>
+
+          <p class="glass">
+            Find every hackathon, workshop and club drive on campus in one place, before the deadline passes.
+          </p>
+
+          <div class="card card--chips" aria-hidden="true">
+            <span class="chip chip--ink">All</span>
+            <span class="chip chip--hackathon">Hackathons</span>
+            <span class="chip chip--workshop">Workshops</span>
+            <span class="chip chip--event">Events</span>
+            <span class="chip chip--recruitment">Recruitment</span>
+            <span class="chip chip--announcement">Notices</span>
+          </div>
+
+          <div class="card card--list">
+            <div class="row">
+              <span class="row__icon row__icon--coral" aria-hidden="true"></span>
+              <span class="row__text"><strong>RoboRumble 24h Hackathon</strong><small>Team Finder · ROS2 / Vision</small></span>
+              <span class="row__value">2 of 4</span>
+            </div>
+            <div class="row">
+              <span class="row__icon row__icon--quad" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+              <span class="row__text"><strong>Club recruitment drive</strong><small>Reviewed by a Super Admin</small></span>
+              <span class="row__value">Live</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="showcase" aria-label="Hivy on web and Android">
+        <figure class="showcase__web">
+          <div class="browser">
+            <span class="browser__bar" aria-hidden="true"><i></i><i></i><i></i><b>hivy.pages.dev</b></span>
+            <img src="img/web-home.webp" alt="Hivy on the web: Home with a featured hackathon countdown and upcoming events" width="1400" height="785" loading="lazy" />
+          </div>
+          <figcaption>Web · Home</figcaption>
+        </figure>
+        <figure class="showcase__phone">
+          <img src="img/phone-clubs.webp" alt="Hivy on Android: the Clubs page, with clubs to follow" width="520" height="1152" loading="lazy" />
+          <figcaption>Android · Clubs</figcaption>
+        </figure>
+        <figure class="showcase__phone">
+          <img src="img/phone-map.webp" alt="Hivy on Android: the campus map with buildings and search" width="432" height="957" loading="lazy" />
+          <figcaption>Android · Map</figcaption>
+        </figure>
+      </section>
+
+      <section class="headaches" aria-labelledby="headaches-title">
+        <h2 class="section-title" id="headaches-title">Six campus headaches, solved</h2>
+        <ol class="headaches__grid">
+          <li><span>01</span><s>Scattered across 20 WhatsApp groups</s>One searchable, verified campus feed</li>
+          <li><span>02</span><s>Missed hackathon deadlines</s>Spotlight with live countdowns</li>
+          <li><span>03</span><s>Hard to find reliable teammates</s>Team Finder, matched by the skills you're missing</li>
+          <li><span>04</span><s>Spam and unverified notices</s>Super Admin review before anything goes live</li>
+          <li><span>05</span><s>Hunting for faculty cabins and emails</s>Searchable directory with one-tap copy</li>
+          <li><span>06</span><s>Confusing blocks, labs and timings</s>Campus map with floor details</li>
+        </ol>
+      </section>
+
+      <!-- 2. Timeline -->
+      <section class="fixes" id="fixes" aria-labelledby="fixes-title">
+        <div class="section-head">
+          <p class="eyebrow">Beta log</p>
+          <h2 class="section-title" id="fixes-title">Release notes</h2>
+          <p class="section-lede">Every release, newest first. Your version number is on the sign-in screen.</p>
+        </div>
+
+        <ol class="timeline">
+          <li class="tl tl--next">
+            <span class="tl__ver">Next</span>
+            <div class="tl__body">
+              <div class="tl__head"><h3>Campus map, showcases and Microsoft sign-in</h3><span class="tag tag--next">Up next</span></div>
+              <time>Rolling out weekly</time>
+              <ul>
+                <li>More campus map buildings and floors</li>
+                <li>Club showcases for every club</li>
+                <li>Sign in with your Microsoft Amrita account</li>
+              </ul>
+            </div>
+          </li>
+          <li class="tl tl--latest">
+            <span class="tl__ver">v0.16.17</span>
+            <div class="tl__body">
+              <div class="tl__head"><h3>Beta rollout</h3><span class="tag tag--latest">Latest</span></div>
+              <time datetime="2026-12-13">13 Dec</time>
+              <ul>
+                <li>Public beta on web and Android</li>
+                <li>Clubs page, and a Clubs shortcut on Home</li>
+                <li>Event covers and recap photos open full screen</li>
+                <li>Buttons on empty and error screens no longer stretch</li>
+              </ul>
+            </div>
+          </li>
+          <li class="tl">
+            <span class="tl__ver">v0.16.1</span>
+            <div class="tl__body">
+              <div class="tl__head"><h3>Sign-in and stability fixes</h3></div>
+              <time datetime="2026-12-11">11 Dec</time>
+              <ul>
+                <li>New email sign-in screen</li>
+                <li>Keyboard no longer covers the sign-in field</li>
+                <li>Saving your profile no longer stalls during announcements</li>
+              </ul>
+            </div>
+          </li>
+          <li class="tl">
+            <span class="tl__ver">v0.15.0</span>
+            <div class="tl__body">
+              <div class="tl__head"><h3>Backoffice UI fixes</h3></div>
+              <time datetime="2026-12-07">7 Dec</time>
+              <ul>
+                <li>Club admin menus stay readable on small screens</li>
+              </ul>
+            </div>
+          </li>
+          <li class="tl">
+            <span class="tl__ver">v0.14.0</span>
+            <div class="tl__body">
+              <div class="tl__head"><h3>UI bug fixes</h3></div>
+              <time datetime="2026-12-05">5 Dec</time>
+              <ul>
+                <li>Error message instead of a blank page</li>
+                <li>Event cards no longer overlap; Follow is centred</li>
+                <li>Focused field stays above the Android keyboard</li>
+                <li>Join requests and reports checked before sending</li>
+              </ul>
+            </div>
+          </li>
+          <li class="tl">
+            <span class="tl__ver">v0.13.0</span>
+            <div class="tl__body">
+              <div class="tl__head"><h3>Forms and notifications</h3></div>
+              <time datetime="2026-12-04">4 Dec</time>
+              <ul>
+                <li>Forms stay open when you tap outside them</li>
+                <li>Announcements reach everyone, even if an account is deleted mid-send</li>
+              </ul>
+            </div>
+          </li>
+          <li class="tl">
+            <span class="tl__ver">v0.12.0</span>
+            <div class="tl__body">
+              <div class="tl__head"><h3>Map fixes</h3></div>
+              <time datetime="2026-11-29">29 Nov</time>
+              <ul>
+                <li>Faculty listed per building</li>
+                <li>Campus map readable in light mode</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- 3. Contact -->
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <div class="contact__card">
+          <div>
+            <p class="eyebrow eyebrow--light">Built by Tensor. Shaped by your feedback.</p>
+            <h2 class="section-title section-title--light" id="contact-title">Found a bug? Tell the builders.</h2>
+            <p class="contact__lede">
+              Report bugs, flag a missing room or faculty member, or ask for a feature. Your note goes straight to
+              the Tensor team.
+            </p>
+          </div>
+          <ul class="contact__list">
+            <li class="contact__team">
+              <img src="img/tensor.webp" alt="" width="230" height="230" />
+              <span>
+                <span class="contact__label">The builders</span>
+                <span class="contact__value">Tensor Club</span>
+              </span>
+            </li>
+            <!-- TODO: add the feedback form link and contact email here once they exist (the brochure lists both as TBD). -->
+            <li>
+              <span class="contact__label">In the app</span>
+              <span class="contact__value">Flag a Team Finder pitch with one tap</span>
+            </li>
+            <li>
+              <span class="contact__label">On campus</span>
+              <span class="contact__value">Amrita Vishwa Vidyapeetham, Coimbatore</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 4. Links -->
+      <section class="get" id="get" aria-labelledby="get-title">
+        <div class="section-head">
+          <p class="eyebrow">30-second access</p>
+          <h2 class="section-title" id="get-title">Join the Hivy beta</h2>
+          <p class="section-lede">Open the web app or install the APK, verify your @amrita.edu email with a 6-digit code, then follow your clubs.</p>
+        </div>
+
+        <div class="get__grid">
+          <a class="get__card get__card--web" href="https://hivy.pages.dev">
+            <span class="get__kicker">Web beta · live now</span>
+            <span class="get__title">hivy.pages.dev</span>
+            <span class="get__text">Use Hivy in any browser on your laptop or phone.</span>
+            <img class="get__img get__img--web" src="img/web-teachers.webp" alt="" width="1100" height="618" loading="lazy" />
+            <span class="arrow arrow--light" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9" /></svg></span>
+          </a>
+          <a class="get__card get__card--apk" href="https://mega.nz/file/4vgjSBgT#s7oPSuqc5qxxIVS5j7VoaVxZ3kOh6ug1QGdJMMMM_RY" rel="noopener">
+            <span class="get__kicker">Android beta</span>
+            <span class="get__title">Download the APK</span>
+            <span class="get__text">Push alerts for the clubs you follow. iOS is coming soon.</span>
+            <img class="get__img get__img--phone" src="img/phone-events.webp" alt="" width="520" height="1152" loading="lazy" />
+            <span class="arrow arrow--light" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9" /></svg></span>
+          </a>
+          <a class="get__card get__card--brochure" href="hivy-beta-brochure.pdf">
+            <span class="get__kicker">PDF · 5 pages</span>
+            <span class="get__title">Read the brochure</span>
+            <span class="get__text">All 12 modules, Team Finder and how we keep your data private.</span>
+            <img class="get__img get__img--cover" src="img/brochure-cover.webp" alt="" width="700" height="991" loading="lazy" />
+            <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9" /></svg></span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <span>Built by Tensor Club · Amrita Vishwa Vidyapeetham, Coimbatore</span>
+      <span>Hivy is a student project, not an official Amrita service.</span>
+    </footer>
+  </body>
+</html>

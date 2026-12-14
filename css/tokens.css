@@ -1,0 +1,427 @@
+@import './fonts.css';
+
+/*
+ * Design tokens (docs/design/guidelines.md). The raw palette comes first,
+ * then the semantic roles the Tailwind preset exposes, then the scales.
+ * Colours are RGB channels so opacity modifiers work (bg-primary/90);
+ * translucent colours carry their alpha. Screens and components use the
+ * roles through the preset, never the raw palette. Keep comments in the
+ * :root block free of braces: the contrast test parses it. Each theme
+ * after it (dark, guidelines §2.6; Justice For Gotham, §2.7) is a
+ * :root[data-theme] block that redefines roles only.
+ */
+:root {
+  /* Raw palette */
+  --coral-50: 253 230 228;
+  --coral-400: 244 139 126;
+  --coral-500: 228 70 75;
+  --coral-600: 204 58 66;
+  --coral-700: 183 48 58;
+  --maroon-900: 91 30 36;
+  --ink-900: 42 21 23;
+  --ink-600: 110 85 87;
+  --ink-500: 122 95 97;
+  --ink-400: 158 135 137;
+  --frame: 255 252 251;
+  --white: 255 255 255;
+  --tint: 251 240 239;
+  --tint-2: 244 227 225;
+  --line: 239 221 219;
+  --ground: 245 231 230;
+  --lilac-50: 236 230 255;
+  --lilac-400: 139 118 232;
+  --lilac-700: 91 69 201;
+  --mint-50: 221 243 230;
+  --mint-400: 63 168 114;
+  --mint-700: 27 112 70;
+  --butter-50: 255 239 176;
+  --butter-200: 241 216 119;
+  --butter-400: 233 183 48;
+  --butter-800: 122 90 0;
+  --sky-50: 225 240 251;
+  --sky-100: 211 232 249;
+  --sky-400: 74 144 194;
+  --sky-700: 31 95 139;
+  --red-50: 252 232 230;
+  --red-700: 179 38 30;
+
+  /* Raw palette, dark theme: warm near-blacks, light inks, and a light and
+     a deep step of each accent. */
+  --black: 0 0 0;
+  --night-950: 20 13 14;
+  --night-900: 28 19 20;
+  --night-850: 36 25 27;
+  --night-800: 46 33 35;
+  --night-700: 62 45 47;
+  --ink-100: 245 235 233;
+  --ink-300: 201 181 182;
+  --ink-350: 176 155 157;
+  --coral-300: 250 170 160;
+  --coral-950: 74 30 34;
+  --lilac-300: 189 176 255;
+  --lilac-950: 44 36 84;
+  --mint-300: 126 214 164;
+  --mint-950: 22 58 40;
+  --butter-950: 66 50 8;
+  --sky-300: 142 197 238;
+  --sky-950: 22 50 74;
+  --red-300: 255 160 150;
+  --red-400: 242 120 110;
+  --red-950: 70 24 22;
+
+  /* Raw palette, Justice For Gotham: neutral greys with no warm tint. */
+  --grey-100: 240 240 240;
+  --grey-300: 190 190 190;
+  --grey-400: 163 163 163;
+  --grey-500: 115 115 115;
+  --grey-600: 82 82 82;
+  --grey-700: 51 51 51;
+  --grey-800: 36 36 36;
+  --grey-850: 26 26 26;
+  --grey-900: 18 18 18;
+
+  /* Roles */
+  --background: var(--frame);
+  --foreground: var(--ink-900);
+  --surface: var(--white);
+  --surface-foreground: var(--ink-900);
+  --surface-glass: var(--white) / 0.95;
+  --muted: var(--tint);
+  --muted-foreground: var(--ink-600);
+  --subtle-foreground: var(--ink-500);
+  --decorative: var(--ink-400);
+  --track: var(--tint-2);
+  --band: var(--ground);
+  --accent: var(--tint-2);
+  --accent-foreground: var(--ink-900);
+  --border: var(--line);
+  --input: var(--line);
+  --ring: var(--coral-700);
+  --primary: var(--coral-700);
+  --primary-foreground: var(--white);
+  --primary-soft: var(--coral-50);
+  --primary-soft-foreground: var(--coral-700);
+  --brand: var(--coral-500);
+  --brand-deep: var(--maroon-900);
+  --brand-deep-foreground: var(--white);
+  --inverse: var(--ink-900);
+  --inverse-foreground: var(--white);
+  --destructive: var(--red-700);
+  --destructive-foreground: var(--white);
+  --destructive-soft: var(--red-50);
+  --scrim: var(--ink-900) / 0.4;
+  /* Behind a cover opened full screen: dark in both themes, so the poster leads. */
+  --scrim-strong: var(--black) / 0.85;
+  /* The splash screen, logo intro and sign-in: black in every theme, as the
+     Hivy wordmark is drawn, with its own text and a white field. */
+  --splash: var(--black);
+  --splash-foreground: var(--grey-100);
+  --splash-muted: var(--grey-400);
+  --splash-error: var(--red-400);
+  --splash-field: var(--white);
+  --splash-field-foreground: var(--black);
+  --splash-field-placeholder: var(--grey-500);
+  --overlay-chip: var(--maroon-900) / 0.3;
+
+  /* Content types: background, text, art gradient */
+  --type-hackathon: var(--coral-50);
+  --type-hackathon-foreground: var(--coral-700);
+  --type-hackathon-art-from: var(--coral-500);
+  --type-hackathon-art-to: var(--coral-700);
+  --type-workshop: var(--lilac-50);
+  --type-workshop-foreground: var(--lilac-700);
+  --type-workshop-art-from: var(--lilac-400);
+  --type-workshop-art-to: var(--lilac-700);
+  --type-event: var(--mint-50);
+  --type-event-foreground: var(--mint-700);
+  --type-event-art-from: var(--mint-400);
+  --type-event-art-to: var(--mint-700);
+  --type-announcement: var(--sky-50);
+  --type-announcement-foreground: var(--sky-700);
+  --type-announcement-art-from: var(--sky-400);
+  --type-announcement-art-to: var(--sky-700);
+  --type-recruitment: var(--butter-50);
+  --type-recruitment-foreground: var(--butter-800);
+  --type-recruitment-art-from: var(--butter-400);
+  --type-recruitment-art-to: var(--butter-800);
+
+  /* Backoffice statuses and revision diffs */
+  --status-approved: var(--mint-50);
+  --status-approved-foreground: var(--mint-700);
+  --status-pending: var(--butter-50);
+  --status-pending-foreground: var(--butter-800);
+  --status-rejected: var(--red-50);
+  --status-rejected-foreground: var(--red-700);
+  --status-draft: var(--tint-2);
+  --status-draft-foreground: var(--ink-600);
+  --status-archived: var(--tint-2);
+  --status-archived-foreground: var(--ink-600);
+  --diff-removed: var(--red-50);
+  --diff-added: var(--mint-50);
+
+  /* The featured hero */
+  --hero-from: var(--coral-400);
+  --hero-via: var(--coral-600);
+  --hero-to: var(--coral-700);
+  --hero-foreground: var(--white);
+  --gradient-hero: radial-gradient(120% 140% at 100% 0%, rgb(var(--hero-from)) 0%, rgb(var(--hero-via)) 20%, rgb(var(--hero-to)) 100%);
+
+  /* Type */
+  --font-display: 'Bricolage Grotesque', 'Bricolage Grotesque Fallback', system-ui, sans-serif;
+  --font-body: 'Plus Jakarta Sans', 'Plus Jakarta Sans Fallback', system-ui, sans-serif;
+  --text-caption: 0.75rem;
+  --text-caption-lh: 1rem;
+  --text-small: 0.8125rem;
+  --text-small-lh: 1.125rem;
+  --text-body: 0.9375rem;
+  --text-body-lh: 1.375rem;
+  --text-title: 1.125rem;
+  --text-title-lh: 1.5rem;
+  --text-heading: 1.375rem;
+  --text-heading-lh: 1.75rem;
+  --text-display: clamp(1.5rem, 1.2rem + 1.2vw, 1.875rem);
+  --text-display-lh: 1.15;
+  --text-hero: clamp(2.125rem, 1.6rem + 2vw, 2.75rem);
+  --text-hero-lh: 1.02;
+  --text-glyph: 6.5rem;
+  --text-glyph-lh: 1;
+  --weight-normal: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+  --leading-none: 1;
+  --leading-tight: 1.15;
+  --leading-snug: 1.3;
+  --leading-normal: 1.5;
+  --tracking-tight: -0.01em;
+  --tracking-normal: 0em;
+  --tracking-wide: 0.08em;
+  --tracking-wider: 0.12em;
+
+  /* Shape and depth */
+  --radius-sm: 0.75rem;
+  --radius-md: 1rem;
+  --radius-lg: 1.5rem;
+  --radius-xl: 1.875rem;
+  --radius-full: 9999px;
+  --shadow-color: var(--maroon-900);
+  --shadow-raised: 0 1px 2px rgb(var(--shadow-color) / 0.05), 0 8px 24px -10px rgb(var(--shadow-color) / 0.16);
+  --shadow-overlay: 0 20px 40px -18px rgb(var(--shadow-color) / 0.35);
+  --shadow-glow: 0 8px 18px -8px rgb(var(--brand) / 0.7);
+  --shadow-focus: 0 0 0 4px rgb(var(--primary-soft));
+  --shadow-thumb: 0 2px 8px rgb(var(--shadow-color) / 0.12);
+
+  /* Motion */
+  --ease-standard: cubic-bezier(0.22, 0.9, 0.25, 1);
+  --ease-spring: cubic-bezier(0.34, 1.36, 0.5, 1);
+  --duration-fast: 200ms;
+  --duration-base: 300ms;
+  --duration-slow: 500ms;
+
+  /* The ambient backdrop (guidelines §4.4): how long one drift takes, how
+     strong the colour washes are, and the dot grid over them. */
+  --duration-ambient: 30s;
+  --ambient-strength: 0.75;
+  /* The top wash at night: deeper than the type backgrounds, and at full strength. */
+  --ambient-night: var(--sky-100);
+  --ambient-night-strength: 1;
+  --ambient-dot: var(--decorative) / 0.22;
+  --ambient-dot-size: 1px;
+  --ambient-dot-gap: 1.75rem;
+
+  /* How much a pill nav item grows under the pointer (0.18 = 18%). */
+  --dock-lift: 0.18;
+
+  /* Layers, icons, layout */
+  --z-behind: -1;
+  --z-header: 40;
+  --z-overlay: 50;
+  --z-toast: 60;
+  --icon-xs: 0.875rem;
+  --icon-sm: 1rem;
+  --icon-md: 1.125rem;
+  --icon-lg: 1.375rem;
+  --icon-stroke: 1.8;
+  --page-max: 82.5rem;
+  --sidebar-width: 15rem;
+  --scrollbar-size: 0.375rem;
+}
+
+/*
+ * Dark theme. Set by data-theme on the root element (public/theme.js before
+ * first paint, then useTheme). Roles only: anything not listed keeps its
+ * light value (the hero, the art gradients, type, shape, motion). Primary
+ * turns light with dark text on it, because coral-700 can't be read as text
+ * on a dark page.
+ */
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --background: var(--night-950);
+  --foreground: var(--ink-100);
+  --surface: var(--night-900);
+  --surface-foreground: var(--ink-100);
+  --surface-glass: var(--night-900) / 0.92;
+  --muted: var(--night-850);
+  --muted-foreground: var(--ink-300);
+  --subtle-foreground: var(--ink-350);
+  --decorative: var(--ink-500);
+  --track: var(--night-800);
+  --band: var(--night-850);
+  --accent: var(--night-800);
+  --accent-foreground: var(--ink-100);
+  --border: var(--night-700);
+  --input: var(--night-700);
+  --ring: var(--coral-400);
+  --primary: var(--coral-400);
+  --primary-foreground: var(--night-950);
+  --primary-soft: var(--coral-950);
+  --primary-soft-foreground: var(--coral-300);
+  --brand-deep: var(--coral-700);
+  --inverse: var(--ink-100);
+  --inverse-foreground: var(--night-950);
+  --destructive: var(--red-400);
+  --destructive-foreground: var(--night-950);
+  --destructive-soft: var(--red-950);
+  --scrim: var(--black) / 0.6;
+
+  --type-hackathon: var(--coral-950);
+  --type-hackathon-foreground: var(--coral-300);
+  --type-workshop: var(--lilac-950);
+  --type-workshop-foreground: var(--lilac-300);
+  --type-event: var(--mint-950);
+  --type-event-foreground: var(--mint-300);
+  --type-announcement: var(--sky-950);
+  --type-announcement-foreground: var(--sky-300);
+  --type-recruitment: var(--butter-950);
+  --type-recruitment-foreground: var(--butter-200);
+
+  --status-approved: var(--mint-950);
+  --status-approved-foreground: var(--mint-300);
+  --status-pending: var(--butter-950);
+  --status-pending-foreground: var(--butter-200);
+  --status-rejected: var(--red-950);
+  --status-rejected-foreground: var(--red-300);
+  --status-draft: var(--night-800);
+  --status-draft-foreground: var(--ink-300);
+  --status-archived: var(--night-800);
+  --status-archived-foreground: var(--ink-300);
+  --diff-removed: var(--red-950);
+  --diff-added: var(--mint-950);
+
+  --shadow-color: var(--black);
+  --ambient-night: var(--sky-950);
+}
+
+/*
+ * Justice For Gotham (guidelines §2.7): black and white, dark. A complete
+ * theme of its own, not laid over the dark one: every colour role is set
+ * here. Content types share one grey, and so do the art, the hero and the
+ * ambient washes. Colour is kept only where it warns or shows a change:
+ * destructive, the rejected status and the revision diffs.
+ */
+:root[data-theme='gotham'] {
+  color-scheme: dark;
+
+  --background: var(--black);
+  --foreground: var(--grey-100);
+  --surface: var(--grey-900);
+  --surface-foreground: var(--grey-100);
+  --surface-glass: var(--grey-900) / 0.92;
+  --muted: var(--grey-850);
+  --muted-foreground: var(--grey-300);
+  --subtle-foreground: var(--grey-400);
+  --decorative: var(--grey-500);
+  --track: var(--grey-800);
+  --band: var(--grey-850);
+  --accent: var(--grey-800);
+  --accent-foreground: var(--grey-100);
+  --border: var(--grey-700);
+  --input: var(--grey-700);
+  --ring: var(--white);
+  --primary: var(--white);
+  --primary-foreground: var(--black);
+  --primary-soft: var(--grey-800);
+  --primary-soft-foreground: var(--white);
+  --brand: var(--white);
+  --brand-deep: var(--white);
+  --brand-deep-foreground: var(--black);
+  --inverse: var(--grey-100);
+  --inverse-foreground: var(--black);
+  --destructive: var(--red-400);
+  --destructive-foreground: var(--black);
+  --destructive-soft: var(--red-950);
+  --scrim: var(--black) / 0.7;
+  --overlay-chip: var(--black) / 0.35;
+
+  --type-hackathon: var(--grey-850);
+  --type-hackathon-foreground: var(--grey-100);
+  --type-hackathon-art-from: var(--grey-600);
+  --type-hackathon-art-to: var(--grey-850);
+  --type-workshop: var(--grey-850);
+  --type-workshop-foreground: var(--grey-100);
+  --type-workshop-art-from: var(--grey-600);
+  --type-workshop-art-to: var(--grey-850);
+  --type-event: var(--grey-850);
+  --type-event-foreground: var(--grey-100);
+  --type-event-art-from: var(--grey-600);
+  --type-event-art-to: var(--grey-850);
+  --type-announcement: var(--grey-850);
+  --type-announcement-foreground: var(--grey-100);
+  --type-announcement-art-from: var(--grey-600);
+  --type-announcement-art-to: var(--grey-850);
+  --type-recruitment: var(--grey-850);
+  --type-recruitment-foreground: var(--grey-100);
+  --type-recruitment-art-from: var(--grey-600);
+  --type-recruitment-art-to: var(--grey-850);
+
+  --status-approved: var(--grey-100);
+  --status-approved-foreground: var(--black);
+  --status-pending: var(--grey-700);
+  --status-pending-foreground: var(--grey-100);
+  --status-rejected: var(--red-950);
+  --status-rejected-foreground: var(--red-300);
+  --status-draft: var(--grey-850);
+  --status-draft-foreground: var(--grey-400);
+  --status-archived: var(--grey-850);
+  --status-archived-foreground: var(--grey-400);
+  --diff-removed: var(--red-950);
+  --diff-added: var(--mint-950);
+
+  --hero-from: var(--grey-600);
+  --hero-via: var(--grey-800);
+  --hero-to: var(--grey-900);
+  --hero-foreground: var(--white);
+
+  --shadow-color: var(--black);
+  --ambient-night: var(--grey-800);
+}
+
+/* Dense areas of the backoffice: inside Table and the review panel. */
+[data-density='compact'] {
+  --radius-sm: 0.5rem;
+  --radius-md: 0.625rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --shadow-raised: 0 1px 2px rgb(var(--shadow-color) / 0.06);
+  --shadow-overlay: 0 8px 24px -12px rgb(var(--shadow-color) / 0.3);
+  --ease-spring: var(--ease-standard);
+  --text-body: 0.875rem;
+  --text-body-lh: 1.25rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 0.01ms;
+    --duration-base: 0.01ms;
+    --duration-slow: 0.01ms;
+  }
+
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+  }
+}
