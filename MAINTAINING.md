@@ -33,6 +33,13 @@ To preview it locally, run `python -m http.server 5180` in this folder and open 
 | Screenshots | `img/`, taken from the brochure |
 | Brochure | `hivy-beta-brochure.pdf` |
 
-Still to do: add the feedback form link and contact email in the contact section of `index.html` (marked `TODO`) and in the README's feedback section.
+## Feedback forms
+
+Both forms belong to the Hivy Tensor Google account. Read responses in each form's Responses tab, or link it to a Google Sheet there. Screenshots from bug reports land in that account's Drive.
+
+- Bug report: https://docs.google.com/forms/d/e/1FAIpQLSewViMEDhxQ4_1w6PyKngQjFw5Aox8ha734wy07MVtF_oEINg/viewform
+- Feedback: https://docs.google.com/forms/d/e/1FAIpQLSfgvnN7cQgxgrO-DG7T2UCtlOnrMVs4zhS9GwcYzi2xWNrKnA/viewform
+
+Still to do: add a contact email, if you want one, to the contact section of `index.html`.
 
 The fonts are under the SIL Open Font License; see `fonts/OFL-*.txt`.

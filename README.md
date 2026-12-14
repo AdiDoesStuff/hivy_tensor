@@ -90,6 +90,12 @@ On Android, if your phone asks, allow your browser to install apps. iPhone app c
 Hivy is in public beta, and it's built by students for students. Found a bug, a missing room, or a teacher we haven't listed? Tell the Tensor team. Your feedback decides what we build next.
 
 <p align="center">
+  <a href="https://docs.google.com/forms/d/e/1FAIpQLSewViMEDhxQ4_1w6PyKngQjFw5Aox8ha734wy07MVtF_oEINg/viewform"><b>🐞 Report a bug</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://docs.google.com/forms/d/e/1FAIpQLSfgvnN7cQgxgrO-DG7T2UCtlOnrMVs4zhS9GwcYzi2xWNrKnA/viewform"><b>⭐ Rate Hivy</b></a>
+</p>
+
+<p align="center">
   <img src="img/tensor.webp" alt="Tensor Club" width="64" /><br />
   <b>Built by Tensor Club</b><br />
   Amrita Vishwa Vidyapeetham, Coimbatore

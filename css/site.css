@@ -728,6 +728,16 @@ a {
   line-height: var(--text-title-lh);
   color: rgb(var(--grey-400));
 }
+.contact__ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.75rem;
+}
+.pill--light {
+  background: rgb(var(--white));
+  color: rgb(var(--ink-900));
+}
 .contact__list {
   display: flex;
   flex-direction: column;
